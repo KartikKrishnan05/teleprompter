@@ -11,7 +11,11 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		AA0000000000000000000002 /* Teleprompter */ = {isa = PBXFileSystemSynchronizedRootGroup; path = Teleprompter; sourceTree = "<group>"; };
+		AA0000000000000000000002 /* Teleprompter */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Teleprompter;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -157,6 +161,7 @@
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = C7K7VM85AJ;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = Teleprompter;
 				INFOPLIST_KEY_NSMicrophoneUsageDescription = "The teleprompter listens to you so the text can follow your voice.";
@@ -170,7 +175,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.Teleprompter;
+				PRODUCT_BUNDLE_IDENTIFIER = kartik;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -183,6 +188,7 @@
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = C7K7VM85AJ;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = Teleprompter;
 				INFOPLIST_KEY_NSMicrophoneUsageDescription = "The teleprompter listens to you so the text can follow your voice.";
@@ -196,7 +202,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.Teleprompter;
+				PRODUCT_BUNDLE_IDENTIFIER = kartik;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
